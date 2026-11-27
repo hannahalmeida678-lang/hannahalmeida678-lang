@@ -63,7 +63,7 @@ Projeto autoral de criação literária e construção de universos narrativos. 
 **Organização e desenvolvimento:**
 - Git
 - GitHub
-- [Outras ferramentas]
+
 
 ---
 
@@ -76,23 +76,21 @@ Projeto autoral de criação literária e construção de universos narrativos. 
 
 ---
 
-## 💬 Vamos nos conectar?
+## meus contatos
 
 Acredito que boas ideias surgem quando diferentes conhecimentos e perspectivas se encontram.
 
 Estou aberta a aprender, compartilhar experiências e colaborar em projetos!
+ **E-mail:** hannah.almeida678@gmail.com
 
-📧 **E-mail:** [Seu e-mail]
 
-💼 **LinkedIn:** [Seu LinkedIn]
-
-🐙 **GitHub:** [Seu usuário do GitHub]
+🐙 **GitHub:** hannahalmeida@gmail.com
 
 ---
 
 *"A curiosidade é o primeiro passo para toda descoberta."* ✨
 
-⭐ Obrigada por visitar meu perfil!
+ Obrigada por visitar meu perfil!
 
 
 <div align="center">
